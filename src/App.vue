@@ -163,7 +163,7 @@
                 </div>
                 <div>
                   <div class="pair-label">Generated</div>
-                  <MediaSlot :src="videoSrc(v.src)" :alt="v.title" />
+                  <MediaSlot :src="v.src" :alt="v.title" />
                 </div>
               </div>
               <figcaption>{{ v.title }}</figcaption>
@@ -178,7 +178,8 @@
           <h2 class="section-title">Multi-view</h2>
           <p class="section-lead">
             Motion is predicted as explicit FLAME parameters, so the same
-            trajectory can be rendered from any viewpoint.
+            frames can be rendered from any viewpoint. The camera orbits the
+            head horizontally; all three views show the same motion.
           </p>
           <div class="video-grid">
             <figure
@@ -187,7 +188,7 @@
               class="video-cell"
             >
               <MediaSlot
-                :src="videoSrc(v.src)"
+                :src="v.src"
                 :alt="`Multi-view: ${v.title}`"
               />
               <figcaption>{{ v.title }}</figcaption>
@@ -268,8 +269,6 @@ import videos from "./data/videos.json";
 
 // Figures go in public/figures/, videos in public/videos/ (paths in data/videos.json).
 // Anything missing is shown as a labeled placeholder.
-// While useSample is true every video slot plays the same sample clip (except Comparison, which has real videos).
-const videoSrc = (path) => (videos.useSample ? videos.sample : path);
 
 // Comparison "Play all": start every video of a sample together and keep them in step with one lead video, the
 // only one with sound (Ours, marked data-audio); several copies of the same speech would echo.

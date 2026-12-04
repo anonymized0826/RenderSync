@@ -1,6 +1,4 @@
 {
-  "useSample": true,
-  "sample": "/videos/placeholder.mp4",
   "comparison": {
     "methods": [
       {
@@ -45,32 +43,32 @@
   "crossIdentity": [
     {
       "title": "Identity 1",
-      "src": "/videos/cross_identity/identity1.mp4",
-      "reference": "/videos/cross_identity/identity1.png"
+      "src": "/cross_identity/id1/video.mp4",
+      "reference": "/cross_identity/id1/image.png"
     },
     {
       "title": "Identity 2",
-      "src": "/videos/cross_identity/identity2.mp4",
-      "reference": "/videos/cross_identity/identity2.png"
+      "src": "/cross_identity/id2/video.mp4",
+      "reference": "/cross_identity/id2/image.png"
     },
     {
       "title": "Identity 3",
-      "src": "/videos/cross_identity/identity3.mp4",
-      "reference": "/videos/cross_identity/identity3.png"
+      "src": "/cross_identity/id3/video.mp4",
+      "reference": "/cross_identity/id3/image.png"
     }
   ],
   "multiview": [
     {
-      "title": "Front",
-      "src": "/videos/multiview/front.mp4"
+      "title": "Azimuth −30°",
+      "src": "/multiview/multiview_e0_a-30.mp4"
     },
     {
-      "title": "Left",
-      "src": "/videos/multiview/left.mp4"
+      "title": "Azimuth 0° (frontal)",
+      "src": "/multiview/multiview_e0_a0.mp4"
     },
     {
-      "title": "Right",
-      "src": "/videos/multiview/right.mp4"
+      "title": "Azimuth +30°",
+      "src": "/multiview/multiview_e0_a30.mp4"
     }
   ]
 }

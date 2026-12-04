@@ -19,16 +19,15 @@ labeled with the file it expects.
 (`gt.mp4` from `evaluations/data/GT/videos/`). `file` per method and the clip list are in `src/data/videos.json`
 (currently clips 467 and 432).
 
-**Other videos** (`public/videos/`, listed in `src/data/videos.json`):
+**Cross-identity:** `public/cross_identity/id{1,2,3}/{image.png,video.mp4}` (reference image and generated
+video), listed in `src/data/videos.json`.
 
-- `cross_identity/identity{1,2,3}.mp4`, each with its reference image `cross_identity/identity{1,2,3}.png`
-  (`python preprocess/pt_to_image.py <ref.pt> --out_dir website/public/videos/cross_identity`, then rename)
-- `multiview/{front,left,right}.mp4`
+**Multi-view:** `public/multiview/multiview_e0_a{-30,0,30}.mp4`, from
+`python scripts/infer_multiview.py --views "0,-30|0,0|0,30" --separate` (camera azimuth in the file name).
 
-While `"useSample": true` in `videos.json`, every video slot plays `videos/placeholder.mp4`. Set it to `false` once
-the real videos are in place. Use H.264 MP4 (`ffmpeg -i in.mp4 -c:v libx264 -pix_fmt yuv420p -c:a aac out.mp4`).
+Use H.264 MP4 (`ffmpeg -i in.mp4 -c:v libx264 -pix_fmt yuv420p -c:a aac out.mp4`).
 
-The repo's `.gitignore` ignores `*.mp4`, so add videos with `git add -f` or host them elsewhere.
+The main RenderSync repo ignores `*.mp4`; this website repo does not, so the videos are committed with the site.
 
 **Streaming performance:** the latency / RTF table is `perf` in `src/App.vue` (same numbers as the paper's
 streaming table); the notes under it are in the template.
