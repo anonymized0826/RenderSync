@@ -1,0 +1,76 @@
+{
+  "useSample": true,
+  "sample": "/videos/placeholder.mp4",
+  "comparison": {
+    "methods": [
+      {
+        "key": "gt",
+        "label": "Ground truth",
+        "file": "gt"
+      },
+      {
+        "key": "sadtalker",
+        "label": "SadTalker",
+        "venue": "CVPR 2023",
+        "file": "sadtalker"
+      },
+      {
+        "key": "ditto",
+        "label": "Ditto",
+        "venue": "ACM MM 2025",
+        "file": "ditto"
+      },
+      {
+        "key": "ours_no_avsm",
+        "label": "Ours (−AVSM)",
+        "newRow": true,
+        "file": "sa2f_la200"
+      },
+      {
+        "key": "ours",
+        "label": "Ours",
+        "file": "sa2f_la200+avsm_la200"
+      },
+      {
+        "key": "ours_gtpose",
+        "label": "Ours (+GT pose)",
+        "file": "sa2f_la200+avsm_la200_gtcam_gteyes"
+      }
+    ],
+    "samples": [
+      "467",
+      "432"
+    ]
+  },
+  "crossIdentity": [
+    {
+      "title": "Identity 1",
+      "src": "/videos/cross_identity/identity1.mp4",
+      "reference": "/videos/cross_identity/identity1.png"
+    },
+    {
+      "title": "Identity 2",
+      "src": "/videos/cross_identity/identity2.mp4",
+      "reference": "/videos/cross_identity/identity2.png"
+    },
+    {
+      "title": "Identity 3",
+      "src": "/videos/cross_identity/identity3.mp4",
+      "reference": "/videos/cross_identity/identity3.png"
+    }
+  ],
+  "multiview": [
+    {
+      "title": "Front",
+      "src": "/videos/multiview/front.mp4"
+    },
+    {
+      "title": "Left",
+      "src": "/videos/multiview/left.mp4"
+    },
+    {
+      "title": "Right",
+      "src": "/videos/multiview/right.mp4"
+    }
+  ]
+}
